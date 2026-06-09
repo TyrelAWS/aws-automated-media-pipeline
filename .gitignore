@@ -1,0 +1,9 @@
+# Local Terraform data
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+
+# Local build artifacts
+*.zip
+lambda_function.zip
