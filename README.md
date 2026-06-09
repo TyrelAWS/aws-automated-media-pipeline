@@ -9,6 +9,7 @@ A fully automated, event-driven serverless image analysis pipeline built on AWS 
 \## 🏗️ Architecture Overview
 
 
+![AWS Automated Media Pipeline Architecture Diagram](architecture_diagram.png)
 
 The architecture is built entirely on AWS and managed via Terraform:
 
